@@ -18,7 +18,7 @@ nav a:hover,nav a[aria-current]{background-size:100% 1px}
 .menu{display:none;border:0;background:none;color:var(--ink);padding:10px;cursor:pointer}
 section,.wrap{padding:clamp(56px,9vw,128px) var(--pad)}
 .hero{min-height:88vh;min-height:88svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:22px;position:relative;isolation:isolate;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url(../img/hero-bg.svg?v=1.0.0) center/cover;animation:drift 18s ease-in-out infinite alternate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url(../img/hero-bg.svg?v=1.0.1) center/cover;animation:drift 18s ease-in-out infinite alternate}
 @keyframes drift{to{transform:scale(1.12)}}
 .hero h1{max-width:13ch;animation:rise 1.3s var(--ease) both}
 .hero p,.hero .btn{animation:rise 1.3s .2s var(--ease) both}
